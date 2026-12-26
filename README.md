@@ -10,7 +10,7 @@ Commando Assault is a Miniclip game from around 2010. The game code credits the 
 
 ## How it runs
 
-Browsers dropped Flash years ago. This page uses [Ruffle](https://ruffle.rs), a free Flash emulator that runs inside your browser, so there's nothing to install.
+Browsers dropped Flash years ago. This page uses [Ruffle](https://ruffle.rs), a free Flash emulator that runs inside your browser, so there's nothing to install. The official 0.8.0 build is in `ruffle/` (MIT/Apache-2.0), so nothing loads from a CDN. To update it, replace the folder with the `web-selfhosted` zip from [Ruffle's releases](https://github.com/ruffle-rs/ruffle/releases).
 
 ## What I changed
 

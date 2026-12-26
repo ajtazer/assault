@@ -1,9 +1,14 @@
 <!doctype html>
 <title>Commando Assault</title>
 <style>body{margin:0;background:#000}</style>
-<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+<script src="ruffle/ruffle.js"></script>
 <script>
   addEventListener("load", () => {
+    if (!window.RufflePlayer) {
+      document.body.insertAdjacentHTML("beforeend",
+        '<p style="color:#fff;font:600 15px sans-serif;text-align:center;margin-top:45vh">Couldn\'t load the Flash player. Check your connection and reload.</p>');
+      return;
+    }
     const p = RufflePlayer.newest().createPlayer();
     p.style.cssText = "width:100vw;height:100vh;display:block";
     document.body.append(p);
